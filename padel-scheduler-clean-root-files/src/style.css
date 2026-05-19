@@ -1,0 +1,171 @@
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f8fafc;
+  color: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 18px 14px 90px;
+}
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+header p {
+  color: #475569;
+  margin: 8px 0 18px;
+}
+.controls {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+label {
+  display: grid;
+  gap: 7px;
+  font-weight: 700;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 14px;
+}
+input, select {
+  width: 100%;
+  height: 48px;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  padding: 0 12px;
+  font-size: 16px;
+  background: white;
+}
+.actions {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 12px;
+  padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  background: rgba(255,255,255,.96);
+  border-top: 1px solid #e2e8f0;
+  z-index: 2;
+}
+button {
+  height: 50px;
+  border: 1px solid #cbd5e1;
+  background: white;
+  border-radius: 16px;
+  font-weight: 800;
+  font-size: 15px;
+}
+button.primary {
+  background: #0f172a;
+  color: white;
+  border-color: #0f172a;
+}
+button svg {
+  vertical-align: middle;
+  margin-right: 6px;
+}
+.layout {
+  display: grid;
+  gap: 16px;
+}
+.panel, .round, .warning {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 22px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+.warning {
+  background: #fffbeb;
+  color: #92400e;
+  border-color: #fde68a;
+}
+.player {
+  display: grid;
+  grid-template-columns: 54px 1fr;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.player span {
+  background: #f1f5f9;
+  border-radius: 12px;
+  padding: 14px 6px;
+  text-align: center;
+  font-weight: 800;
+}
+.roundTitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.roundTitle h2 {
+  margin: 0 0 12px;
+}
+.roundTitle span {
+  background: #f1f5f9;
+  border-radius: 999px;
+  padding: 7px 12px;
+  color: #475569;
+}
+.courts {
+  display: grid;
+  gap: 12px;
+}
+.court {
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 14px;
+}
+.court h3 {
+  margin: 0 0 10px;
+}
+.team {
+  background: #f1f5f9;
+  border-radius: 14px;
+  padding: 12px;
+  font-weight: 800;
+}
+.team small {
+  display: block;
+  color: #64748b;
+  text-transform: uppercase;
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+.vs {
+  text-align: center;
+  color: #94a3b8;
+  font-weight: 900;
+  padding: 8px;
+}
+.sitout {
+  margin-top: 12px;
+  background: #fffbeb;
+  color: #92400e;
+  border-radius: 14px;
+  padding: 12px;
+}
+@media (min-width: 760px) {
+  main { padding: 32px; }
+  .controls { grid-template-columns: repeat(4, 1fr); }
+  .actions {
+    position: static;
+    display: flex;
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin-bottom: 16px;
+  }
+  .layout { grid-template-columns: 330px 1fr; }
+  .courts { grid-template-columns: repeat(2, 1fr); }
+}
